@@ -1,0 +1,514 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #202326;
+    background-color: #f5f4f0;
+}
+
+header {
+    width: 100%;
+    min-height: 90px;
+    background-color: #151a1a;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6%;
+    color: white;
+}
+
+.logo {
+    font-family: 'Manrope', sans-serif;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.menu {
+    display: flex;
+    gap: 35px;
+}
+
+.menu a, .contakt a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.menu a:hover {
+    color: #ff970e;
+}
+
+.contakt {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.contakt p {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.knopka {
+    display: inline-block;
+    background-color: #ff970e;
+    color: #171717;
+    text-decoration: none;
+    padding: 13px 20px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.knopka:hover, button:hover {
+    background-color: #e78300;
+}
+
+.odin {
+    min-height: 620px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 70px 6%;
+    overflow: hidden;
+    background-color: #222;
+}
+
+.heroimg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+}
+
+.odin::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0,0,0,0.78), rgba(0,0,0,0.08));
+}
+
+.first-info {
+    position: relative;
+    z-index: 1;
+    color: white;
+    max-width: 760px;
+}
+
+.orange {
+    color: #f28a00;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+.first-info h1 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 48px;
+    line-height: 1.18;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+
+.first-info > p:not(.orange) {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #e3e3e3;
+}
+
+.firstbutton {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 32px;
+}
+
+.knopkawhite {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.knopkawhite:hover {
+    color: #ff970e;
+}
+
+.tovar {
+    padding: 65px 6% 70px;
+    background-color: #f5f4f0;
+}
+
+.tovar h2, .about h2, .zakaz h2, .rab h2 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.tovar .orange, .about .orange, .zakaz .orange, .rab .orange {
+    margin-bottom: 12px;
+}
+
+.opisanie {
+    color: #777e80;
+    font-size: 15px;
+    margin-bottom: 35px;
+}
+
+.list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 22px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.10);
+}
+
+.product img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.product h3 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 19px;
+    margin: 15px 18px 7px;
+}
+
+.product p {
+    color: #777e80;
+    font-size: 13px;
+    margin: 0 18px 16px;
+}
+
+.product span {
+    color: #ed8500;
+    font-size: 11px;
+    font-weight: 700;
+    margin-left: 18px;
+}
+
+.preim {
+    margin-top: 28px;
+    background-color: #e9e6de;
+    border-radius: 10px;
+    padding: 25px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.preim div {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.preim h3 {
+    color: #f28a00;
+    font-family: 'Manrope', sans-serif;
+    font-size: 28px;
+}
+
+.preim p {
+    font-size: 12px;
+    line-height: 1.6;
+    color: #686e6b;
+}
+
+.preim b {
+    color: #252a28;
+    font-size: 13px;
+}
+
+.rab {
+    background-color: #171c1c;
+    color: white;
+    padding: 85px 6% 95px;
+}
+
+.rabopis {
+    color: #b6bdbb;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.rablist {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 55px;
+}
+
+.rablist div {
+    background-color: #252b2b;
+    border: 1px solid #343b3b;
+    border-radius: 9px;
+    padding: 25px;
+}
+
+.rablist h3 {
+    color: #ff970e;
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.rablist h4 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.rablist p {
+    color: #aeb5b3;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.about {
+    background-color: #f5f4f0;
+    padding: 85px 6%;
+}
+
+.about p:not(.orange) {
+    color: #737b7c;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+.zakaz {
+    background-color: #e9e6de;
+    padding: 60px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.zakaztext {
+    max-width: 650px;
+}
+
+.zakaztext > p:last-child {
+    color: #777e80;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+form {
+    background-color: white;
+    width: 48%;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.formlist {
+    display: flex;
+    gap: 15px;
+}
+
+form label {
+    display: block;
+    color: #737b7c;
+    font-size: 12px;
+    margin-bottom: 18px;
+    flex: 1;
+}
+
+form input {
+    width: 100%;
+    height: 43px;
+    display: block;
+    margin-top: 8px;
+    border: 1px solid #deded9;
+    background-color: #f8f8f6;
+    border-radius: 5px;
+    padding: 10px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 13px;
+}
+
+form input:focus {
+    outline: 2px solid #ff970e;
+    border-color: transparent;
+}
+
+form button {
+    width: 100%;
+    border: none;
+    background-color: #ff970e;
+    padding: 15px;
+    border-radius: 6px;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #151a1a;
+    color: white;
+    padding: 22px 6%;
+    font-size: 12px;
+}
+
+
+/*планшет*/
+@media (max-width: 1000px) {
+    header {
+        flex-wrap: wrap;
+        gap: 20px;
+        padding: 20px 4%;
+    }
+
+    .menu {
+        gap: 18px;
+    }
+
+    .first-info h1 {
+        font-size: 38px;
+    }
+
+    .list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .preim, .rablist {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .zakaz {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    form {
+        width: 100%;
+    }
+}
+
+
+/*телефон*/
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .menu {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 11px;
+    }
+
+    .contakt {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .contakt p {
+        font-size: 12px;
+    }
+
+    .odin {
+        min-height: 570px;
+        padding: 55px 22px;
+    }
+
+    .first-info h1 {
+        font-size: 31px;
+    }
+
+    .first-info > p:not(.orange) {
+        font-size: 14px;
+    }
+
+    .firstbutton {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .tovar, .rab, .about {
+        padding: 55px 22px;
+    }
+
+    .tovar h2, .about h2, .zakaz h2, .rab h2 {
+        font-size: 25px;
+    }
+
+    .list {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .product img {
+        height: 210px;
+    }
+
+    .preim, .rablist {
+        grid-template-columns: 1fr;
+    }
+
+    .preim {
+        padding: 20px;
+    }
+
+    .rablist {
+        margin-top: 30px;
+    }
+
+    .about p:not(.orange) br, .rabopis br {
+        display: none;
+    }
+
+    .zakaz {
+        padding: 50px 22px;
+        gap: 25px;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    .formlist {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    footer {
+        padding: 20px 22px;
+    }
+}
